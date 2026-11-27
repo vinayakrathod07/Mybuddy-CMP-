@@ -151,6 +151,7 @@ class SplashActivity : AppCompatActivity() {
         }
     }
 
+    @Suppress("DEPRECATION")
     private fun proceedToNextScreen() {
         val intent = if (FirebaseRepository.isUserSignedIn()) {
             Intent(this, MainActivity::class.java)

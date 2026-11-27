@@ -6,6 +6,7 @@ import kotlinx.coroutines.withContext
 
 object DostAIEngine {
 
+    @Suppress("UNUSED_PARAMETER")
     suspend fun queryDost(
         context: Context,
         userQuery: String,

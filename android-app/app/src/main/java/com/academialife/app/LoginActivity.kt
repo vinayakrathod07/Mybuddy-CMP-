@@ -461,6 +461,7 @@ class LoginActivity : AppCompatActivity() {
 
         var otpSent = false
         var storedVerificationId: String? = null
+        @Suppress("UNUSED_VALUE", "ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
         var resendToken: PhoneAuthProvider.ForceResendingToken? = null
 
         btnAction.setOnClickListener {

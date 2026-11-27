@@ -52,7 +52,6 @@ class DeadlineGuardianWorker(
             createNotificationChannels()
 
             if (!FirebaseRepository.isUserSignedIn()) return Result.success()
-            val userId = FirebaseRepository.getCurrentUserId()
             val tasks = FirebaseRepository.getTasks()
             val pending = tasks.filter { it.status != "completed" }
 

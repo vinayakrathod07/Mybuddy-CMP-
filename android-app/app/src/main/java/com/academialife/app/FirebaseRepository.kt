@@ -709,7 +709,7 @@ object FirebaseRepository {
                 sessionDate = dateStr,
                 startTime = "18:00",
                 endTime = "19:30",
-                durationMinutes = 90,
+                durationMinutes = (dailyHours * 60).toInt().coerceIn(30, 240),
                 status = "scheduled",
                 recommendationReason = reason
             )
@@ -937,8 +937,8 @@ object FirebaseRepository {
         val studySessions = getStudySessions()
         val docs = getDocuments()
 
-        var answer = ""
-        var sourceText = ""
+        val answer: String
+        val sourceText: String
 
         // Multi-language keyword detectors
         val isTimetableQuery = queryLower.contains("class") || queryLower.contains("timetable") ||
@@ -1361,6 +1361,7 @@ object FirebaseRepository {
         return cachedGamification
     }
 
+    @Suppress("UNUSED_PARAMETER")
     fun addXP(points: Int, reason: String): GamificationProfile {
         val newXP = cachedGamification.xpPoints + points
         val newLevel = when {

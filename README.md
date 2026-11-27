@@ -95,7 +95,22 @@ git clone https://github.com/vinayakrathod07/Mybuddy-CMP-.git
 cd Mybuddy-CMP-
 ```
 
-### 2. Install dependencies
+### 2. 📱 Android Application (Instant Run & Deployment)
+
+The complete native Android application is located in `android-app/`:
+
+- **One-Click Mobile Run (USB Phone)**:
+  - Connect your Android phone with **USB Debugging** enabled.
+  - Double-click `run_on_mobile.bat` (or execute `./run_on_mobile.sh`). It detects `adb`, installs the latest APK, and launches the app!
+- **Pre-Built Production APKs**:
+  - **Release APK (Signed & Optimized):** [`android-app/app/build/outputs/apk/release/app-release.apk`](android-app/app/build/outputs/apk/release/app-release.apk)
+  - **Debug APK:** [`android-app/app/build/outputs/apk/debug/app-debug.apk`](android-app/app/build/outputs/apk/debug/app-debug.apk)
+- **Android Studio**:
+  - Open `android-app` in Android Studio (Iguana / Jellyfish / Ladybug), let Gradle sync, and run on any emulator or connected phone.
+
+### 3. 🌐 Web Application Setup
+
+#### Install dependencies
 
 Using npm:
 

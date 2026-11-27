@@ -63,6 +63,11 @@ object StudentAIEngine {
                 messageParts.add("💧 Tip: You've had ${wellness.waterGlasses}/8 glasses of water today. Drink 1 glass to boost focus (+15 XP)!")
             }
 
+            // 5. Gamification Streak
+            if (gamification.streakDays > 0) {
+                messageParts.add("🔥 ${gamification.streakDays}-day streak active (${gamification.xpPoints} XP)!")
+            }
+
             val finalTitle = if (urgentTasks.isNotEmpty() || criticalSub != null) {
                 "⚡ Dost's Action Required Strategy"
             } else {
